@@ -4,7 +4,7 @@
 
 - S1 Data Table 1 lists weight, stalk length, long axis and minor axis for 100 numbered Ginkgo fruits. 350 of its 400 measurement cells equal MATLAB's default random stream: `randn` after `rng(0)`, scaled and rounded. All four columns are covered: 91, 95, 86 and 78 of 100 cells.
 - Each column is a window of 100 consecutive draws, `a + b·z`. The centres `a` are 7.8, 35, 27 and 23. These are the weight and dimensions the paper gives for its 3D-printed "simulated fruit". The scales `b` are 0.4, 2, 0.5 and 0.5.
-- The paper presents the table as measurements of "100 Ginkgo biloba fruits in their mature phase (mid-September) on four Ginkgo biloba trees in the field". The table is also the data behind Fig 2. We found no statement that the values were simulated.
+- The paper presents the table as measurements of "100 Ginkgo biloba fruits in their mature phase (mid-September) on four Ginkgo biloba trees in the field". The paper says these measurements are shown in Fig 2. We found no statement that the values were simulated.
 - The other 50 cells differ from the generated value. In every one of them the printed value is nearer the column's centre than the generated value. These cells include 14 of the 20 draws that lie more than 2 SD from the centre.
 - Fig 2 plots histograms of the four columns. The weight histogram equals the S1 Data column in all 9 bars. The other three panels differ from the S1 Data columns in 6 of 11, 7 of 8 and 7 of 10 bars.
 
